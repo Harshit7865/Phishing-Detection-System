@@ -64,7 +64,12 @@ in the app and saved in `metrics.json`. Add your own numbers here after training
 - HTTPS does not prove a site is safe
 
 ## Screenshots
-Add screenshots of Home, URL Analysis, History and Model Information in a `screenshots/` folder and link them here.
+<img width="1910" height="1010" alt="Screenshot 2026-12-06 184638" src="https://github.com/user-attachments/assets/b7d57d5d-0dc7-477c-869f-f0b446746fe7" />
+<img width="1912" height="1016" alt="Screenshot 2026-12-06 184745" src="https://github.com/user-attachments/assets/b97c68a0-f36b-4d22-a48c-749cc0ed59c7" />
+<img width="1912" height="1072" alt="Screenshot 2026-12-06 184759" src="https://github.com/user-attachments/assets/a918311d-17e3-45e3-aed6-f081d0585ea2" />
+<img width="1912" height="1012" alt="Screenshot 2026-12-06 184824" src="https://github.com/user-attachments/assets/bed040b6-8dae-4455-9256-7e5b1ce7289e" />
+<img width="1917" height="1018" alt="Screenshot 2026-12-06 184846" src="https://github.com/user-attachments/assets/834ad3f5-29de-4c0e-a6c3-0af223e9ec40" />
+<img width="1917" height="1013" alt="Screenshot 2026-12-06 184855" src="https://github.com/user-attachments/assets/5f642756-b05f-49cb-bc56-86d3d36cfe90" />
 
 ## Security note
 Never commit passwords, API keys or private data.
