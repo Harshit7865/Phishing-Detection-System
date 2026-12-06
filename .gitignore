@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+history.csv
+.DS_Store
+data/*.csv
+model.pkl
+dataset.csv
